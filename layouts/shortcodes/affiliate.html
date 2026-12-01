@@ -1,0 +1,17 @@
+{{- $product := partial "affiliate-data.html" (dict "id" (.Get "id")) -}}
+{{- $linkName := .Get "link" -}}
+
+{{- $target := false -}}
+{{- range $product.links -}}
+  {{- if eq .name $linkName -}}
+    {{- $target = . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if not $target -}}
+  {{- errorf "Affiliate link not found: %s / %s" (.Get "id") $linkName -}}
+{{- end -}}
+
+<a href="{{ $target.url }}" target="_blank" rel="nofollow sponsored noopener">
+  {{- .Get "text" | default $target.name -}}
+</a>

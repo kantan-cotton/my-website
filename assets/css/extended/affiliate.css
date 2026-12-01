@@ -1,0 +1,59 @@
+.affiliate-card {
+    display: flex;
+    gap: 20px;
+    padding: 16px;
+    margin: 24px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.affiliate-card-image {
+    flex: 0 0 120px;
+}
+
+.affiliate-card-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.affiliate-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.affiliate-card-name {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.affiliate-card-description {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.affiliate-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.affiliate-card-links a {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+    .affiliate-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .affiliate-card-image {
+        flex-basis: 90px;
+    }
+}

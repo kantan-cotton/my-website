@@ -1,0 +1,8 @@
+{{- $id := .id -}}
+{{- $product := index site.Data.affiliates.products $id -}}
+
+{{- if not $product -}}
+  {{- errorf "Affiliate product not found: %s" $id -}}
+{{- end -}}
+
+{{- return $product -}}

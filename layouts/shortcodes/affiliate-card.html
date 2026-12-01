@@ -1,0 +1,31 @@
+{{- $product := partial "affiliate-data.html" (dict "id" (.Get "id")) -}}
+
+<div class="affiliate-card">
+  {{ with $product.image }}
+    <div class="affiliate-card-image">
+      <img src="{{ . }}" alt="{{ $product.name }}" loading="lazy">
+    </div>
+  {{ end }}
+
+  <div class="affiliate-card-info">
+    <div class="affiliate-card-name">
+      {{ $product.name }}
+    </div>
+
+    {{ with $product.description }}
+      <div class="affiliate-card-description">
+        {{ . }}
+      </div>
+    {{ end }}
+
+    <div class="affiliate-card-links">
+      {{ range $product.links }}
+        <a href="{{ .url }}"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          {{ .name }}
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</div>

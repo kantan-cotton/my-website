@@ -11,7 +11,7 @@ aliases:
 source:
 description: ノートプロパティさえ設定していれば、Basesを使って月ごとの読書記録なども簡単に内部リンクとして取得できる。
 created: 2026-10-19 15:58:33
-modified: 2026-11-25
+modified: 2026-12-01
 slug: 0nwynuoi
 images:
   - /images/posts/0nwynuoi/ogp.webp
@@ -30,7 +30,13 @@ draft: false
 　なのでノートプロパティに、たとえばcreatedとかcreation_dateとか、わかりやすいプロパティを自分で設定するのがよい。かといって自分でいちいち時刻を入力するのは面倒である。そのため、TemplaterやQuickAddといったプラグインを使って、ファイル作成と同時に時刻を自動で入力するなど対応する必要がある。
 　しかし、それもそれで面倒といえば面倒な場合、ファイル作成時や更新時を自動でノートプロパティに入力してくれる専用のプラグインの使用が考えられる。わたしはUpdate modified dateを使用している。
 
-<a href="https://github.com/alangrainger/obsidian-frontmatter-modified-date"><img src="https://gh-card.dev/repos/alangrainger/obsidian-frontmatter-modified-date.svg"></a>
+<a class="article-card" href="https://github.com/alangrainger/obsidian-frontmatter-modified-date" target="_blank" rel="noopener noreferrer">
+  <img class="article-card-image" src="https://opengraph.githubassets.com/f649dc78083cacbde4c80038476785ff2050a69d848c937fe3082a506465e430/alangrainger/obsidian-frontmatter-modified-date" alt="">
+  <span class="article-card-content">
+    <span class="article-card-title">GitHub - alangrainger/obsidian-frontmatter-modified-date: Automatically update a frontmatter/YAML modified date field</span>
+    <span class="article-card-description">Automatically update a frontmatter/YAML modified date field - alangrainger/obsidian-frontmatter-modi…</span>
+  </span>
+</a>
 
 　Update modified dateはインストールして設定すれば、ファイルを編集していると勝手に作成日時や更新日時を自動でノートプロパティに挿入してくれる。ファイルの先頭にプロパティの区切りがない場合や、作成日時を挿入するためのプロパティが設定されていない場合は、それらもいっしょに補ってくれる。ちなみに作成日時のプロパティにすでに値がある場合は上書きしない。
 　とりあえず設定すべきなのは4箇所。

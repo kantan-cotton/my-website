@@ -1,0 +1,10 @@
+book001:
+  name: "あひる"
+  image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71uSnpTaexL._SL1500_.jpg"
+  description: "我が家にあひるがやってきた。知人から頼まれて飼うことになったあひるの名前は「のりたま」。娘のわたしは、2階の部屋にこもって資格試験の勉強をしている。あひるが来てから、近所の子どもたちが頻繁に遊びにく…"
+
+  links:
+    - name: "Amazon"
+      url: "https://amzn.asia/d/07SfvXuq"
+    - name: "DMM"
+      url: "https://book.dmm.com/product/841664/b510dkaka00624/"
