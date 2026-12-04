@@ -4,22 +4,23 @@ layout: single
 description: 管理者の情報やサイトの案内が掲載されているページです。
 date: 2026-09-26
 created: 2026-09-26
-modified: 2026-11-25
+modified: 2026-12-05
 showtoc: false
 ---
 
 ## 👻管理者
 
 - P.N：<ruby> 吉備 <rp>(</rp><rt>きび</rt><rp>)</rp> </ruby><ruby> 椎菜 <rp>(</rp><rt>しいな</rt><rp>)</rp> </ruby>
-- お問い合わせページは[こちら](https://tano-shiina.com/contact/)
+- お問い合わせページは[こちら]({{< ref "contact" >}})
 
 ## ☃️サイト案内
 
-- [Book](https://tano-shiina.com/categories/book/)：本を読むと、なにかしら感じたり思ったりをする
-- [Video](https://tano-shiina.com/categories/video/)：映像作品ぜんぱん🍞
-- [Game](https://tano-shiina.com/categories/game/)：画面酔いしやすい
-- [Essay](https://tano-shiina.com/categories/essay/)：つまるところ雑文のたぐい
-- [Wiki](https://tano-shiina.com/wiki/)：ブログ未満の断片があつまっている。詳しくは[こちら](https://tano-shiina.com/wiki/about/)
+- [Book]({{< ref "categories/book/" >}})：本を読むと、なにかしら感じたり思ったりをする
+- [Video]({{< ref "categories/video/" >}})：映像作品ぜんぱん🍞
+- [Game]({{< ref "categories/game/" >}})：画面酔いしやすい
+- [Essay]({{< ref "categories/essay/" >}})：つまるところ雑文のたぐい
+- [Wiki]({{< ref "wiki/" >}})：Cosense的な断片のあつまり。詳しくは[こちら]({{< ref "wiki/about/" >}})
+- [Status]({{< ref "status/" >}})：SNSのバックアップとしてのつぶやき
 
 ## 📎リンク
 
