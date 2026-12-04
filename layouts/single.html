@@ -8,6 +8,7 @@
       この記事にはアフィリエイト広告が含まれています
     </div>
     {{- end }}
+    {{- if ne .Section "status" }}
     <h1 class="post-title entry-hint-parent">
       {{ .Title }}
       {{- if .Draft }}
@@ -19,6 +20,7 @@
       </span>
       {{- end }}
     </h1>
+    {{- end }}
     {{- if .Description }}
     <div class="post-description">
       {{ .Description }}
@@ -47,6 +49,12 @@
   </div>
   {{- end }}
 
+  {{- if eq .Section "status" }}
+<div class="status-back">
+  <a href="/status/">↩ Back</a>
+</div>
+{{- end }}
+  
   {{- partial "extend_post_content.html" . }}
 
   {{- partial "related.html" . }}

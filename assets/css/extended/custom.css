@@ -449,3 +449,87 @@ h6 {
     color: #888888;
     text-align: center;
 }
+
+.status-permalink {
+    font-size: 0.8rem;
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.status-permalink:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* Status投稿 */
+.status-entry {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+/* 最後の投稿は区切り線なし */
+.status-entry:last-child {
+    border-bottom: none;
+}
+
+/* 投稿日時 */
+.status-entry time {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+/* 個別ページへのリンク */
+.status-permalink {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+.status-back {
+    margin-top: 24px;
+    font-size: 0.9rem;
+}
+
+.status-entry {
+    display: flex;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.status-avatar img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.status-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.status-entry time {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.status-permalink {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+.status-page-description {
+    color: var(--secondary);
+}
+
+.status-page-header {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+}

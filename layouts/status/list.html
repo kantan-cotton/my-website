@@ -1,0 +1,35 @@
+{{ define "main" }}
+<header class="page-header status-page-header">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}
+  <div class="post-description status-page-description">
+    {{ . }}
+  </div>
+  {{ end }}
+</header>
+<div class="status-list">
+  {{ range .RegularPages.ByDate.Reverse }}
+    <article class="status-entry">
+  <div class="status-avatar">
+    <img src="/images/avatar.jpg" alt="">
+  </div>
+
+  <div class="status-body">
+  <div class="status-author">
+    <span class="status-name">きびしいな…</span>
+    <span class="status-handle">@kibi_shiina</span>
+    <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+      {{ .Date.Format "2006-01-02 15:04" }}
+    </time>
+  </div>
+
+  <div class="status-content">
+    {{ .Content }}
+  </div>
+
+  <a class="status-permalink" href="{{ .RelPermalink }}">Permalink</a>
+</div>
+</article>
+  {{ end }}
+</div>
+{{ end }}

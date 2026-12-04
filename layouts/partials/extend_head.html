@@ -3,3 +3,7 @@
 {{- if eq .Section "wiki" }}
 <link rel="stylesheet" href="{{ "css/extended/wiki.css" | absURL }}">
 {{- end }}
+
+{{ if and (eq .Section "status") (not .IsSection) }}
+<meta name="robots" content="noindex, follow">
+{{ end }}

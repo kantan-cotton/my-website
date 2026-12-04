@@ -79,6 +79,11 @@ enableRobotsTXT = true
   weight = 25
 
 [[menu.main]]
+  name = "Status"
+  url = "/status/"
+  weight = 28
+
+[[menu.main]]
   name = "Search"
   url = "/search/"
   weight = 30
