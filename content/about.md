@@ -4,7 +4,7 @@ layout: single
 description: 管理者の情報やサイトの案内が掲載されているページです。
 date: 2026-09-26
 created: 2026-09-26
-modified: 2026-12-05
+modified: 2026-12-06
 showtoc: false
 ---
 
@@ -20,7 +20,7 @@ showtoc: false
 - [Game]({{< ref "categories/game/" >}})：画面酔いしやすい
 - [Essay]({{< ref "categories/essay/" >}})：つまるところ雑文のたぐい
 - [Wiki]({{< ref "wiki/" >}})：Cosense的な断片のあつまり
-- [Scribble]({{< ref "scribbles/" >}})：SNSのバックアップとしてのつぶやき
+- [Scribble]({{< ref "scribbles/" >}})：SNSのバックアップ+補足としての走り書き
 
 ## 📎リンク
 

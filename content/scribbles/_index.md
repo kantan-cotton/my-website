@@ -1,6 +1,6 @@
 ---
 title: "Scribbles"
-description: SNS風セクション。同期したときしか更新されないため即時性は低い（※このセクションの投稿はRSSに含まれません）
+description: 可算名詞：[しばしば複数形で] 走り書きしたもの，落書き; 雑文.
 outputs:
   - HTML
 ---
