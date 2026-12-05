@@ -1,19 +1,19 @@
-
 {{- $src := .Get 0 -}}
 {{- $alt := .Get 1 -}}
 {{- $caption := .Get 2 -}}
 
 {{- $resource := .Page.Resources.GetMatch $src -}}
 
-{{- with $resource }}
+{{- $url := $src -}}
+{{- with $resource -}}
+  {{- $url = .RelPermalink -}}
+{{- end -}}
+
 <figure>
-  <a href="{{ .RelPermalink }}" data-lightbox="gallery">
-    <img src="{{ .RelPermalink }}" alt="{{ $alt }}">
+  <a href="{{ $url }}" data-lightbox="gallery">
+    <img src="{{ $url }}" alt="{{ $alt }}">
   </a>
   {{- with $caption }}
   <figcaption>{{ . }}</figcaption>
   {{- end }}
 </figure>
-{{- else }}
-  {{- errorf "Lightbox image not found: %s (%s)" $src .Page.Path }}
-{{- end }}

@@ -8,7 +8,7 @@
       この記事にはアフィリエイト広告が含まれています
     </div>
     {{- end }}
-    {{- if ne .Section "status" }}
+    {{- if ne .Section "scribbles" }}
     <h1 class="post-title entry-hint-parent">
       {{ .Title }}
       {{- if .Draft }}
@@ -49,9 +49,9 @@
   </div>
   {{- end }}
 
-  {{- if eq .Section "status" }}
-<div class="status-back">
-  <a href="/status/">↩ Back</a>
+  {{- if eq .Section "scribbles" }}
+<div class="scribble-back">
+  <a href="/scribbles/">↩ Back</a>
 </div>
 {{- end }}
   

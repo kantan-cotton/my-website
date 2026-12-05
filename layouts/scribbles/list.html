@@ -1,0 +1,35 @@
+{{ define "main" }}
+<header class="page-header scribble-page-header">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}
+  <div class="post-description scribble-page-description">
+    {{ . }}
+  </div>
+  {{ end }}
+</header>
+<div class="scribble-list">
+  {{ range .RegularPages.ByDate.Reverse }}
+    <article class="scribble-entry">
+  <div class="scribble-avatar">
+    <img src="/images/avatar.jpg" alt="">
+  </div>
+
+  <div class="scribble-body">
+  <div class="scribble-author">
+    <span class="scribble-name">きびしいな…</span>
+    <span class="scribble-handle">@kibi_shiina</span>
+    <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+      {{ .Date.Format "2006-01-02 15:04" }}
+    </time>
+  </div>
+
+  <div class="scribble-content">
+    {{ .Content }}
+  </div>
+
+  <a class="scribble-permalink" href="{{ .RelPermalink }}">Permalink</a>
+</div>
+</article>
+  {{ end }}
+</div>
+{{ end }}

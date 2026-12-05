@@ -19,8 +19,8 @@ showtoc: false
 - [Video]({{< ref "categories/video/" >}})：映像作品ぜんぱん🍞
 - [Game]({{< ref "categories/game/" >}})：画面酔いしやすい
 - [Essay]({{< ref "categories/essay/" >}})：つまるところ雑文のたぐい
-- [Wiki]({{< ref "wiki/" >}})：Cosense的な断片のあつまり。詳しくは[こちら]({{< ref "wiki/about/" >}})
-- [Status]({{< ref "status/" >}})：SNSのバックアップとしてのつぶやき
+- [Wiki]({{< ref "wiki/" >}})：Cosense的な断片のあつまり
+- [Scribble]({{< ref "scribbles/" >}})：SNSのバックアップとしてのつぶやき
 
 ## 📎リンク
 

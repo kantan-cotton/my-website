@@ -79,8 +79,8 @@ enableRobotsTXT = true
   weight = 25
 
 [[menu.main]]
-  name = "Status"
-  url = "/status/"
+  name = "Scribbles"
+  url = "/scribbles/"
   weight = 28
 
 [[menu.main]]

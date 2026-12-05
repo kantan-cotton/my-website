@@ -450,30 +450,30 @@ h6 {
     text-align: center;
 }
 
-.status-permalink {
+.scribble-permalink {
     font-size: 0.8rem;
     color: var(--secondary);
     text-decoration: none;
 }
 
-.status-permalink:hover {
+.scribble-permalink:hover {
     color: var(--primary);
     text-decoration: underline;
 }
 
-/* Status投稿 */
-.status-entry {
+/* scribble投稿 */
+.scribble-entry {
     padding: 16px 0;
     border-bottom: 1px solid var(--border);
 }
 
 /* 最後の投稿は区切り線なし */
-.status-entry:last-child {
+.scribble-entry:last-child {
     border-bottom: none;
 }
 
 /* 投稿日時 */
-.status-entry time {
+.scribble-entry time {
     display: block;
     font-size: 0.8rem;
     color: var(--secondary);
@@ -481,55 +481,75 @@ h6 {
 }
 
 /* 個別ページへのリンク */
-.status-permalink {
+.scribble-permalink {
     display: inline-block;
     margin-top: 8px;
     font-size: 0.8rem;
 }
 
-.status-back {
+.scribble-back {
     margin-top: 24px;
     font-size: 0.9rem;
 }
 
-.status-entry {
+.scribble-entry {
     display: flex;
     gap: 12px;
     padding: 16px 0;
     border-bottom: 1px solid var(--border);
 }
 
-.status-avatar img {
+.scribble-avatar img {
     width: 48px;
     height: 48px;
     border-radius: 50%;
     object-fit: cover;
 }
 
-.status-body {
+.scribble-body {
     flex: 1;
     min-width: 0;
 }
 
-.status-entry time {
+.scribble-entry time {
     display: block;
     font-size: 0.8rem;
     color: var(--secondary);
     margin-bottom: 8px;
 }
 
-.status-permalink {
+.scribble-permalink {
     display: inline-block;
     margin-top: 8px;
     font-size: 0.8rem;
 }
 
-.status-page-description {
+.scribble-page-description {
     color: var(--secondary);
 }
 
-.status-page-header {
+.scribble-page-header {
     padding-bottom: 16px;
     border-bottom: 1px solid var(--border);
     margin-bottom: 24px;
+}
+
+.scribble-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.scribble-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.scribble-gallery p {
+    margin: 0;
+    min-width: 0;
 }
