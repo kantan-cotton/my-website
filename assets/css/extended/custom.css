@@ -558,3 +558,10 @@ h6 {
 .scribble-content ol {
     padding-inline-start: 40px;
 }
+
+@media (max-width: 767px) {
+    .scribble-content {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
