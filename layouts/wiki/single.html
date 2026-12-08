@@ -47,10 +47,9 @@
 {{- $outgoing := slice }}
 
 {{- range site.RegularPages }}
-    {{- if eq .Section "wiki" }}
-        {{- if strings.Contains $current.RawContent .RelPermalink }}
-            {{- $outgoing = $outgoing | append . }}
-        {{- end }}
+    {{- $target := . }}
+    {{- if and $target.File (strings.Contains $current.RawContent (printf `ref "%s"` (printf "/%s/%s/" $target.Section $target.File.ContentBaseName))) }}
+        {{- $outgoing = $outgoing | append $target }}
     {{- end }}
 {{- end }}
 
@@ -61,14 +60,6 @@
         {{- range $outgoing }}
         {{- $page := . }}
         <a class="wiki-card" href="{{ $page.RelPermalink }}">
-            {{- with $page.Params.images }}
-                {{- $image := index . 0 }}
-                {{- with $page.Resources.GetMatch $image }}
-                <div class="wiki-card-image">
-                    <img src="{{ .RelPermalink }}" alt="" loading="lazy">
-                </div>
-                {{- end }}
-            {{- end }}
             <div class="wiki-card-content">
                 <h2>{{ $page.Title }}</h2>
                 {{- with $page.Description }}
@@ -87,10 +78,11 @@
 {{- $current := . }}
 {{- $backlinks := slice }}
 
-{{- range where site.RegularPages "Section" "==" "wiki" }}
-    {{- if ne .RelPermalink $current.RelPermalink }}
-        {{- if strings.Contains .RawContent $current.RelPermalink }}
-            {{- $backlinks = $backlinks | append . }}
+{{- range site.RegularPages }}
+    {{- $source := . }}
+    {{- if and $source.File (ne $source.RelPermalink $current.RelPermalink) }}
+        {{- if strings.Contains $source.RawContent (printf `ref "/%s/%s/"` $current.Section $current.File.ContentBaseName) }}
+            {{- $backlinks = $backlinks | append $source }}
         {{- end }}
     {{- end }}
 {{- end }}
@@ -102,14 +94,6 @@
         {{- range $backlinks }}
         {{- $page := . }}
         <a class="wiki-card" href="{{ $page.RelPermalink }}">
-            {{- with $page.Params.images }}
-                {{- $image := index . 0 }}
-                {{- with $page.Resources.GetMatch $image }}
-                <div class="wiki-card-image">
-                    <img src="{{ .RelPermalink }}" alt="" loading="lazy">
-                </div>
-                {{- end }}
-            {{- end }}
             <div class="wiki-card-content">
                 <h2>{{ $page.Title }}</h2>
                 {{- with $page.Description }}
