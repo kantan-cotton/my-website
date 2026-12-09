@@ -10,7 +10,7 @@ aliases:
 description: 加藤典洋が講談社文芸文庫版の高橋源一郎『さようなら、ギャングたち』の解説において、第二部「詩の学校」について評したときに出てきた表現
 source:
 created: 2026-12-09 16:43:34
-modified: 2026-12-09 23:52:43
+modified: 2026-12-10 00:08:57
 slug: ze325otg
 images:
   - ogp.webp
@@ -37,4 +37,4 @@ draft: "false"
 
 [^1]: 高橋源一郎『さようなら、ギャングたち』, p.357, 講談社, 1997
 
-[^2]: 米澤穂信, [『インシテミル』映画化の制作発表がありました](http://pandreamium.sblo.jp/article/34837253.html), A study in gray, 2026-12-09閲覧
+[^2]: 米澤穂信, [『インシテミル』映画化の制作発表がありました』](http://pandreamium.sblo.jp/article/34837253.html), A study in gray, 2026-12-09閲覧
