@@ -3,6 +3,7 @@
   {{- with .Title }} title="{{ . }}"{{ end }}
   {{- $url := urls.Parse .Destination }}
   {{- if and $url.Host (not (or (eq $url.Host "tano-shiina.com") (eq $url.Host "www.tano-shiina.com"))) }}
+    class="external-link"
     target="_blank"
     rel="noopener noreferrer"
   {{- end }}

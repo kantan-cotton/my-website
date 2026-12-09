@@ -5,7 +5,7 @@ date: 2026-12-08T20:31:12+09:00
 slug: 13cn13dc
 image:
 created: 2026-12-08
-modified: 2026-12-08 21:53:59
+modified: 2026-12-09 21:52:42
 draft: false
 tags:
   - tropes

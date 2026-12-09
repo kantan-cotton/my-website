@@ -16,8 +16,10 @@
 <div class="wiki-grid">
     {{- $pages := where site.RegularPages "Section" "==" "wiki" }}
     {{- $pages = sort $pages "Params.modified" "desc" }}
+    {{- $paginator := .Paginate $pages 40 }}
 
-    {{- range $pages }}
+    {{- range $paginator.Pages }}
+
     {{- $page := . }}
     <a class="wiki-card" href="{{ $page.RelPermalink }}">
         {{- with $page.Params.images }}
@@ -41,5 +43,7 @@
     </a>
     {{- end }}
 </div>
+
+{{- template "_internal/pagination.html" . }}
 
 {{- end }}

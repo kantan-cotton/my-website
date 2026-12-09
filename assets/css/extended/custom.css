@@ -204,9 +204,26 @@ blockquote p {
   color: #DC9FE3;
 }
 
+.post-content a.external-link,
+.wiki-description a.external-link {
+  color: #349b1d;
+}
+
+:root[data-theme="dark"] .post-content a.external-link,
+:root[data-theme="dark"] .wiki-description a.external-link {
+  color: #e1a95f;
+}
+
+.post-content a.external-link::after,
+.wiki-description a.external-link::after {
+  content: " ↗";
+  font-size: 0.8em;
+  text-decoration: none;
+}
+
 /* ライトモードの背景 */
 :root {
-  --theme: ##F5F3ED;
+  --theme: #F8F7F6;
 }
 
 .share-buttons img[alt="LINE"] {
