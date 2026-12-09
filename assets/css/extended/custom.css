@@ -211,7 +211,7 @@ blockquote p {
 
 :root[data-theme="dark"] .post-content a.external-link,
 :root[data-theme="dark"] .wiki-description a.external-link {
-  color: #e1a95f;
+  color: #8bcfeb;
 }
 
 .post-content a.external-link::after,
