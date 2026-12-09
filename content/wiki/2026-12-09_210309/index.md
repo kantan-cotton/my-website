@@ -7,7 +7,7 @@ feature:
 title: 男の争い (1955)
 description: ジュールス・ダッシンが監督した犯罪映画
 created: 2026-12-04 20:38:43
-modified: 2026-12-09 21:47:45
+modified: 2026-12-10 01:14:24
 slug: fl85m7z4
 date: 2026-12-09T21:03:09+09:00
 tags:
@@ -35,6 +35,9 @@ draft: false
 - あと走る人。ジョーの妻であるルイーズ（ジャニーヌ・ダルセイ）が走るカットは一瞬だけどよかった。『街の野獣』では役者を走らせまくっていたな。
 - 撮影はフィリップ・アゴスティーニ
 	- 同じく撮影監督を担当しているブレッソンの『[罪の天使たち](https://www.amazon.co.jp/gp/video/detail/B0CY4ZY9H3)』や『[ブローニュの森の貴婦人たち](https://www.amazon.co.jp/dp/B0CVG5ZF81)』がプライムビデオにあるのを知らなかった。気が向いたら見よう。
+
+> [!WARNING]- ネタバレあり
+> - 小道具でいうと大事なのは電話だろう（ベタだけど）。映画の冒頭ではトニーが電話で呼んだらジョーはすぐに駆けつけてくれたが、終盤では電話で連絡がとれないゆえにすれ違ってしまうことで事態がより悪化する。
 
 <a class="article-card" href="https://www.amazon.co.jp/gp/video/detail/B0HBYB64HC" target="_blank" rel="noopener noreferrer">
   <img class="article-card-image" src="https://m.media-amazon.com/images/S/pv-target-images/17c180dcc6f31f832a6a2b2d88c06403b6c1ca2fb15b508c5134f13360d4192a.jpg" alt="">
